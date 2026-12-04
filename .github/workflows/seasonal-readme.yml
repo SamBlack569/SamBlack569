@@ -1,0 +1,27 @@
+name: Seasonal README
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # every day at 00:00 UTC
+  workflow_dispatch:       # adds a "Run workflow" button for testing
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Apply seasonal theme
+        run: python .github/scripts/seasonal.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git commit -am "🎨 Seasonal README update" -m "Co-authored-by: Samuel Maciel <96317226+SamBlack569@users.noreply.github.com>"
+            git push
+          fi
