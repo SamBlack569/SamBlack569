@@ -10,11 +10,11 @@
     <picture>
       <source
         media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-        srcset="https://unluckybee.pythonanywhere.com?theme=light&scan=false&eq_color=D42426&spin=true"
+        srcset="https://unluckybee.pythonanywhere.com?theme=light&scan=false&eq_color=165B33&spin=true"
       />
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://unluckybee.pythonanywhere.com?theme=dark&scan=false&eq_color=D42426&spin=true"
+        srcset="https://unluckybee.pythonanywhere.com?theme=dark&scan=false&eq_color=165B33&spin=true"
       />
       <img alt="Current Spotify Song" height="125"> <!-- https://github.com/SamBlack569/Spotify-Readme -->
     </picture>
